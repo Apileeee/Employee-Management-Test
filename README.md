@@ -325,7 +325,7 @@ MIT
 
 ## Author
 
-Full-Stack Development Team
+Arafil Azmi
 
 ---
 
