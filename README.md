@@ -1,4 +1,4 @@
-# 🚀 Full-Stack Management Application
+# Full-Stack Management Application
 
 Aplikasi manajemen karyawan dan user dengan autentikasi JWT. Dibuat menggunakan ReactJS (NextJS) untuk frontend dan NodeJS (Express) untuk backend API.
 
@@ -325,7 +325,7 @@ MIT
 
 ## Author
 
-Full-Stack Development Team
+Arafil Azmi
 
 ---
 
