@@ -50,7 +50,7 @@ export default function RootLayout({ children }) {
             }}
           >
             <p style={{ marginBottom: 0 }}>
-              © 2024 Manajemen. All rights reserved.
+              © 2025 Arafil Azmi. All rights reserved.
             </p>
           </footer>
         </AuthProvider>
